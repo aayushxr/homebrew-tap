@@ -1,6 +1,6 @@
 cask "passbook" do
-  version "0.1.0"
-  sha256 "5fa3c485460b14987f052fbc868256db4d8b76b40600be71fc23aaa629aa28cf"
+  version "0.2.0"
+  sha256 "6782d1f66a01f1b18604118fc251149b26bba707b1df0305eb8fc916e6296256"
 
   url "https://github.com/aayushxr/passbook/releases/download/v#{version}/passbook-#{version}.zip"
   name "passbook"
